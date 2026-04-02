@@ -30,3 +30,6 @@ https://brittanychiang.com/
 
 **Stylish Portfolio**
 https://blackrockdigital.github.io/startbootstrap-stylish-portfolio/
+
+**Portfolio Template** — Bilingual (EN/RU), dark mode, case studies. Vanilla HTML/CSS/JS, zero dependencies, ~300 KB.
+https://github.com/diyoriko/portfolio-template
